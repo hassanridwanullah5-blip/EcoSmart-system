@@ -274,7 +274,7 @@ header {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: start;
+    align-items: center;
     width: 100%;
     min-height: 460px;
     overflow: hidden; 
@@ -284,17 +284,18 @@ header {
     background-color: #F2F8F3;
 }
 .quick-actions p:first-child{
-    font-size: 12px;
+    font-size: 1.8em;
     color: #087243;
     font-weight: bold;
 }
 .quick-actions h2{
-    font-size: 18px;
+    font-size: 2.5em;
 }
 .quick-actions p:nth-of-type(2){
-    font-size: 10px;
+    font-size: 0.9em;
     color: #087243;
     font-weight: 500;
+    margin-bottom: 10px;
 }
 #learn-more{
     display: grid;

@@ -263,7 +263,7 @@ main{
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: start;
+    align-items: center;
     width: 100%;
     min-height: 460px;
     overflow: hidden; 
@@ -272,23 +272,38 @@ main{
     margin: 0;
     background-color: #F2F8F3;
 }
-.quick-actions p:first-child,
-#recycle-education p:first-child{
-    font-size: 12px;
+#recycling-infoText-learnMore{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+#recycle-education,
+.process-infoText{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.quick-actions > p:first-child,
+.process-infoText > p:first-child{
+    font-size: 1.9em;
     color: #087243;
     font-weight: bold;
 }
 .quick-actions h2,
 #recycle-education h2{
-    font-size: 18px;
+    font-size:1.7em;
     color: #0c442a;
 }
 .quick-actions p:nth-of-type(2),
-#recycle-education p:nth-of-type(2){
-    font-size: 10px;
+.process-infoText p:nth-of-type(2){
+    font-size: 0.9em;
     color: #087243;
     font-weight: 500;
     margin-bottom: 20px;
+    width: 100%;
 }
 #recycle-education p:nth-of-type(2){
     font-size: 13px;
@@ -336,6 +351,8 @@ main{
     object-position: center;
     display: block;
     transition: transform 400ms ease;
+    border-radius: 20px;
+    overflow: hidden;
 }
 .quick-sections:hover .quick-sections-image > img{
     transform: scale(1.06);
@@ -423,13 +440,6 @@ main{
     padding: 20px 30px;
     margin: 0;
     background-color: rgb(233, 250, 234);
-}
-#recycling-infoText-learnMore{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-    /* gap: 10px; */
 }
 .process-info{
     display: flex;
@@ -650,7 +660,7 @@ footer{
   font-size: 10px;
 }
 
-@media (max-width: 900px){
+/* @media (max-width: 900px){
     header{
         grid-template-columns: 120px 1fr;
         gap: 12px;
@@ -797,4 +807,4 @@ footer{
         scroll-behavior: auto !important;
         transition-duration: 0.01ms !important;
     }
-}
+} */
