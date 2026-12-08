@@ -115,9 +115,6 @@ main{
     font-weight: 700;
     color: rgb(33, 75, 33);
     font-family: "Poppins", sans-serif;
-    font-size: 12px;
-}
-.page-links p{
     font-size: 10px;
 }
 .page-links a:hover,
