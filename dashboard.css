@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  width: 100%;
+  min-height: 110px;
+  display: grid;
+  grid-template-columns: 150px 1fr 50px;
+  align-items: center;
+  gap: 40px;
+  padding: 10px 58px;
+  background: #fff;
+}
+
+.ecosmart-logo {
+    height: 90px;
+}
+.ecosmart-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.pages {
+    height: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.page-links {
+    flex: 1 1 0;
+    min-width: 0;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.page-links a {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  color: rgb(33, 75, 33);
+  text-decoration: none;
+  text-align: center;
+  font-size: 10px;
+  font-weight: 700;
+  transition: 180ms ease;
+}
+.page-links a::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  bottom: 3px;
+  left: 12px;
+  height: 2px;
+  border-radius: 2px;
+  background: #087243;
+  transform: scaleX(0);
+  transition: 180ms ease;
+}
+.page-links a:hover,
+.page-links a:focus-visible {
+    color: #087243;
+    background: #eff8f1;
+    transform: translateY(-3px);
+}
+.page-links a:hover::after,
+.page-links a:focus-visible::after {
+    transform: scaleX(1);
+}
+.menu {
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.menu a {
+    color: rgb(38, 65, 34);
+}
+main {
+    display: flex;
+    flex: 1;
+    align-items: stretch;
+    justify-content: flex-start;
+    margin-top: 110px;
+    min-height: calc(100vh - 75px);
+}
+.sidebar {
+    width: 230px;
+    flex-shrink: 0;
+    background-color: #064b2b;
+    color: white;
+    padding: 20px;
+}
+.main-dashboard {
+    flex: 1;
+    min-width: 0;
+    padding: 25px;
+}
+
+
+
+footer {
+  width: 100%;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(30px, 8vw, 200px);
+  padding: 20px 30px 40px;
+  background: #064b2b;
+  color: #fff;
+}
+.footer-logo {
+    width: 100px;
+}
+.footer-logo img {
+    width: 100%;
+}
+.contact-info {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    height: 30px;
+}
+.contact-info a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 9px;
+}
+.contact-info a + a {
+    border-left: 1px solid #a8c5b6;
+    padding-left: 25px;
+}
+#media-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+.footer-icons {
+    display: flex;
+    gap: 10px;
+}
+.footer-icons a {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #064b2b;
+    background: #fff;
+    text-decoration: none;
+}
+.footer-icons i {
+    font-size: 14px;
+}
+#media-info p {
+    font-size: 9px;
+}

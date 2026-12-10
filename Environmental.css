@@ -172,11 +172,19 @@ main { width: 100%; padding-top: 110px; }
   gap: 8px;
   z-index: 2;
 }
-.tip-title h3 { font-size: 12px; line-height: 1.2; color: #0c442a; }
+.tip-title{
+  top: -5px;
+  padding-top: 20px;
+}
+.tip-title h3 { 
+  font-size: 12px;
+  line-height: 1.2;
+  color: #0c442a;
+}
 .tip-icon {
-  width: 43px;
-  height: 43px;
-  flex: 0 0 43px;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
   display: flex;
   align-items: center;
   justify-content: center;
