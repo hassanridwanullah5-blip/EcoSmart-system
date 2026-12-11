@@ -157,7 +157,10 @@ main { width: 100%; padding-top: 110px; }
   box-shadow: 0 4px 14px rgba(6, 75, 43, 0.08);
   transition: 220ms ease;
 }
-.tip-card:hover { transform: translateY(-7px); box-shadow: 0 14px 28px rgba(6, 75, 43, 0.14); }
+.tip-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 14px 28px rgba(6, 75, 43, 0.14);
+}
 .tip-image { height: 155px; margin: 10px 10px 0; overflow: hidden; border-radius: 8px; }
 .tip-image img { width: 100%; height: 100%; display: block; object-fit: cover; transition: 400ms ease; }
 .tip-card:hover .tip-image img { transform: scale(1.06); }
@@ -193,7 +196,13 @@ main { width: 100%; padding-top: 110px; }
   color: #fff;
   font-size: 17px;
 }
-.tip-content p { min-height: 58px; color: #087243; font-size: 10px; line-height: 1.55; }
+.tip-content p {
+  min-height: 58px;
+  color: #087243;
+  font-size: 10px;
+  line-height: 1.55;
+  margin-top: 8px;
+}
 .tip-content a {
   display: inline-flex;
   align-items: center;
@@ -204,7 +213,9 @@ main { width: 100%; padding-top: 110px; }
   font-size: 11px;
   font-weight: 700;
 }
-.tip-content a:hover { gap: 9px; }
+.tip-content a:hover {
+  gap: 9px;
+}
 
 .resources-banner {
   width: calc(100% - 116px);

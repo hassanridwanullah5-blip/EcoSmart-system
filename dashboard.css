@@ -116,6 +116,30 @@ main {
     color: white;
     padding: 20px;
 }
+.sideber-links{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.sidebar-link{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 8px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+.sidebar-link:hover,
+.sidebar-link.active {
+    background-color: #176b48;
+}
+.sidebar-link i {
+    font-size: 16px;
+    width: 20px;
+}
 .main-dashboard {
     flex: 1;
     min-width: 0;

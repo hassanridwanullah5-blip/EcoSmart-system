@@ -282,6 +282,7 @@ main{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    width: 100%;
 }
 .quick-actions > p:first-child,
 .process-infoText > p:first-child{
