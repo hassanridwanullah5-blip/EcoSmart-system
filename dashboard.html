@@ -128,9 +128,255 @@
                   alt="Lagos city skyline">
           </div>
           </section>
-          <section class="statistics"></section>
-          <section class="analytics"></section>
-          <section class="dashboard-info"></section>
+          <section class="statistics">
+            <div class="stat-card">
+              <div class="stat-heading">
+                <i class="fa-solid fa-trash-can"></i>
+                <p>Total Waste Reported</p>
+              </div>
+
+              <h2>248</h2>
+              <p class="stat-growth">↗ 12%</p>
+              <small>vs. last month</small>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-heading">
+                <i class="fa-solid fa-truck"></i>
+                <p>Waste Collected</p>
+              </div>
+
+              <h2>186</h2>
+              <p class="stat-growth">↗ 8%</p>
+              <small>vs. last month</small>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-heading">
+                <i class="fa-solid fa-recycle"></i>
+                <p>Recycled Materials</p>
+              </div>
+
+              <h2>42.5 kg</h2>
+              <p class="stat-growth">↗ 18%</p>
+              <small>vs. last month</small>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-heading">
+                <i class="fa-solid fa-leaf"></i>
+                <p>Cleaner Communities</p>
+              </div>
+
+              <h2>3</h2>
+              <small>Active collection areas</small>
+            </div>
+          </section>
+          <section class="analytics">
+            <div class="analytics-card reports-overview">
+              <div class="analytics-heading">
+                <i class="fa-solid fa-chart-column"></i>
+                <h3>Waste Reports Overview</h3>
+              </div>
+              <div class="chart-placeholder">
+                <div class="chart-top">
+                  <span>Reports submitted</span>
+                  <select>
+                    <option>Last 7 Days</option>
+                    <option>Last 30 Days</option>
+                    <option>Last 3 Months</option>
+                  </select>
+                </div>
+                <div class="bar-chart">
+                  <div class="bar-item">
+                    <div class="bar bar-1"></div>
+                    <span>20 Oct</span>
+                  </div>
+                  <div class="bar-item">
+                    <div class="bar bar-2"></div>
+                    <span>21 Oct</span>
+                  </div>
+                  <div class="bar-item">
+                    <div class="bar bar-3"></div>
+                    <span>22 Oct</span>
+                  </div>
+                  <div class="bar-item">
+                    <div class="bar bar-4"></div>
+                    <span>23 Oct</span>
+                  </div>
+                  <div class="bar-item">
+                    <div class="bar bar-5"></div>
+                    <span>24 Oct</span>
+                  </div>
+                  <div class="bar-item">
+                    <div class="bar bar-6"></div>
+                    <span>25 Oct</span>
+                  </div>
+                  <div class="bar-item">
+                    <div class="bar bar-7"></div>
+                    <span>26 Oct</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="analytics-card waste-by-type">
+              <div class="analytics-heading">
+                <i class="fa-solid fa-recycle"></i>
+                <h3>Waste by Type</h3>
+              </div>
+              <div class="donut-placeholder">
+                <div class="donut-chart">
+                  <div class="donut-center">
+                    <strong>248</strong>
+                    <span>Total Reports</span>
+                  </div>
+                </div>
+                <div class="donut-legend">
+                  <div class="legend-item">
+                    <span class="legend-color plastic"></span>
+                    <span>Plastic</span>
+                    <strong>35%</strong>
+                  </div>
+                  <div class="legend-item">
+                    <span class="legend-color organic"></span>
+                    <span>Organic</span>
+                    <strong>25%</strong>
+                  </div>
+                  <div class="legend-item">
+                    <span class="legend-color paper"></span>
+                    <span>Paper</span>
+                    <strong>18%</strong>
+                  </div>
+                  <div class="legend-item">
+                    <span class="legend-color metal"></span>
+                    <span>Metal</span>
+                    <strong>10%</strong>
+                  </div>
+                  <div class="legend-item">
+                    <span class="legend-color glass"></span>
+                    <span>Glass</span>
+                    <strong>7%</strong>
+                  </div>
+                  <div class="legend-item">
+                    <span class="legend-color other"></span>
+                    <span>Other</span>
+                    <strong>5%</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="analytics-card collection-locations">
+              <div class="analytics-heading">
+                <i class="fa-solid fa-location-dot"></i>
+                <h3>Collection Locations</h3>
+              </div>
+              <div class="map-placeholder">
+                <iframe src="https://www.google.com/maps?q=Lagos%2C%20Nigeria&output=embed"
+                  width="100%" height="100%" style="border: 0;" allowfullscreen loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade" title="Map of Lagos, Nigeria">
+                </iframe>
+              </div>
+            </div>
+          </section>
+          <section class="dashboard-bottom">
+            <div class="bottom-card recent-activity">
+              <div class="bottom-heading">
+                <h3>
+                  <i class="fa-solid fa-clock-rotate-left"></i>
+                  Recent Activity
+                </h3>
+                <a href="#">View All</a>
+              </div>
+              <div class="activity-list">
+                <div class="activity-item">
+                  <i class="fa-solid fa-file-circle-plus"></i>
+                  <div>
+                    <h4>New Waste Report</h4>
+                    <p>Waste reported in Ikeja, Lagos.</p>
+                    <span>Today</span>
+                  </div>
+                </div>
+                <div class="activity-item">
+                  <i class="fa-solid fa-truck"></i>
+                  <div>
+                    <h4>Waste Collected</h4>
+                    <p>Waste collected successfully in Yaba.</p>
+                    <span>Yesterday</span>
+                  </div>
+                </div>
+                <div class="activity-item">
+                  <i class="fa-solid fa-recycle"></i>
+                  <div>
+                    <h4>Recycling Activity</h4>
+                    <p>Plastic recycling activity recorded.</p>
+                    <span>2 days ago</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="bottom-card environmental-impact">
+              <div class="bottom-heading">
+                <h3>
+                  <i class="fa-solid fa-leaf"></i>
+                  Environmental Impact
+                </h3>
+              </div>
+              <div class="impact-list">
+                <div class="impact-item">
+                  <div class="impact-icon">
+                    <i class="fa-solid fa-tree"></i>
+                  </div>
+                  <div class="impact-details">
+                    <h4>Energy Saved</h4>
+                    <p>125 kWh</p>
+                  </div>
+                </div>
+                <div class="impact-item">
+                  <div class="impact-icon">
+                    <i class="fa-solid fa-leaf"></i>
+                  </div>
+                  <div class="impact-details">
+                    <h4>Carbon Emissions Reduced</h4>
+                    <p>85 kg CO₂</p>
+                  </div>
+                </div>
+                <div class="impact-item">
+                  <div class="impact-icon">
+                    <i class="fa-solid fa-recycle"></i>
+                  </div>
+                  <div class="impact-details">
+                    <h4>Materials Recycled</h4>
+                    <p>42.5 kg</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="bottom-card quick-actions">
+              <div class="bottom-heading">
+                <h3>
+                  <i class="fa-solid fa-bolt"></i>
+                  Quick Actions
+                </h3>
+              </div>
+              <div class="action-list">
+                <a href="report-waste.html" class="action-item">
+                  <i class="fa-solid fa-plus"></i>
+                  <span>Report New Waste</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="waste-collection.html" class="action-item">
+                  <i class="fa-solid fa-truck"></i>
+                  <span>View Collection Schedule</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="recycling.html" class="action-item">
+                  <i class="fa-solid fa-recycle"></i>
+                  <span>Explore Recycling Guide</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </section>
         </section>      
       </main>
       <footer>
