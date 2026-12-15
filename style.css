@@ -65,4 +65,8 @@ body{
         width: 90%;
         height: auto;
     }
+
+    .container img{
+        width: 70%;
+    }
 }
