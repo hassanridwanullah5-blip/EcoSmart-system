@@ -733,8 +733,9 @@ footer{
     .info{
         padding: 40px 24px;
     }
-    .hero-image{
-        height: min(58vw, 420px);
+    .quick-actions{
+        display: flex;
+        flex-direction: column;
     }
     #learn-more{
         grid-template-columns: repeat(2, minmax(0, 1fr));
