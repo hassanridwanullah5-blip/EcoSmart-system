@@ -679,8 +679,57 @@ footer{
         justify-self: end;
     }
     .hero-section{
-        grid-template-columns: minmax(0, 1fr);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
     }
+    .hero-image{
+        width: 100%;
+        height: auto;
+        border-top-left-radius: 0;
+    }
+    .hero-image img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+    .icons{
+        display: flex;
+        /* flex-wrap: wrap; */
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+    }
+    .icons
+    .health-icons{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .health-icons p{
+        text-align: center;
+        width: 100%;
+    }
+
+    .info{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 24px 20px 24px;
+    }
+
+    .info h1,
+    .info > p:first-child,
+    .info > p:nth-of-type(2){
+        text-align: center;
+        width: 100%;
+    }
+    
     .info{
         padding: 40px 24px;
     }
@@ -695,6 +744,11 @@ footer{
         width: calc(50% - 10px);
         justify-self: center;
     }
+    .process-info{
+        display: grid;
+        grid-template-columns: repeat(2, minmax(2, 1fr));
+    }
+    
     footer{
         flex-wrap: wrap;
         justify-content: space-between;

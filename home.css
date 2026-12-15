@@ -109,9 +109,7 @@ header {
     font-family: "Poppins", sans-serif;
     font-size: 10px;
 }
-/* .page-links p{
-    font-size: 10px;
-} */
+
 .page-links a:hover,
 .page-links a:focus-visible{
     color: #087243;
@@ -552,7 +550,41 @@ footer{
     .mobile-pages .page-links i {
         width: 22px;
     }
+
+    .hero{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding-top: 110px;
+    }
+
+    .info{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 24px 20px 24px;
+    }
+
+    .info h1,
+    .info > p:first-child,
+    .info > p:nth-of-type(2){
+        text-align: center;
+        width: 100%;
+    }
+    #learn-more{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+        margin: 10px 0 0 0;
+    }
+    .quick-actions p:nth-of-type(2){
+        font-size: 0.8em;
+    }
+        
 }
+   
 @media (max-width: 480px){
     header{
         grid-template-columns: 100px 1fr;

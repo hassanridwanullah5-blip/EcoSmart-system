@@ -729,14 +729,41 @@ footer{
         grid-row: 1;
         justify-self: end;
     }
-    .hero{
+    /* .hero{
         grid-template-columns: minmax(0, 1fr);
-    }
-    .info{
+    } */
+    /* .info{
         padding: 40px 24px;
-    }
+    } */
     .hero-image{
         height: min(58vw, 420px);
+        border-top-left-radius: 0;
+    }
+    .hero{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding-top: 10px;
+    }
+
+    .info{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 24px 20px 24px;
+    }
+
+    .info h1,
+    .info > p:first-child,
+    .info > p:nth-of-type(2){
+        text-align: center;
+        width: 100%;
+    }
+    .reports-section{
+        display: flex;
+        flex-direction: column;
     }
     footer{
         flex-wrap: wrap;

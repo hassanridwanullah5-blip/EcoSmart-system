@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" sizes="32x32" href="./Images/ECOSMART Circular City Logo white.png">
     <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="header.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <title>EcoSmart System</title>
 </head>
@@ -14,51 +15,71 @@
         <div class="ecosmart-logo">
           <img src="./Images/Logo-Landscape.png" alt="EcoSmart logo" />
         </div>
-        <div class="pages">
+        <div class="pages desktop-pages">
           <div class="page-links">
             <a href="home-page.html">
-              <i class="fa-solid fa-house" style="color: rgb(38, 65, 34); font-size: 22px;"></i>
+              <i class="fa-solid fa-house"></i>
               Home
             </a>
           </div>
           <div class="page-links">
             <a href="report-waste.html">
-              <i class="fa-solid fa-triangle-exclamation" style="color: rgb(38, 65, 34); font-size: 22px;"></i>
+              <i class="fa-solid fa-triangle-exclamation"></i>
               Report Waste
             </a>
           </div>
           <div class="page-links">
             <a href="recycling.html">
-              <i class="fa-solid fa-recycle" style="color: rgb(38, 65, 34); font-size: 22px;"></i>
+              <i class="fa-solid fa-recycle"></i>
               Recycling
             </a>
           </div>
           <div class="page-links">
             <a href="waste-collection.html">
-              <i class="fa-solid fa-truck" style="color: rgb(38, 65, 34); font-size: 22px;"></i>
+              <i class="fa-solid fa-truck"></i>
               Waste Collection
             </a>
           </div>
           <div class="page-links">
             <a href="./Environmental.html">
-              <i class="fa-solid fa-lightbulb" style="color: rgb(38, 65, 34); font-size: 22px;"></i>
+              <i class="fa-solid fa-lightbulb"></i>
               Environmental Tips
             </a>
           </div>
           <div class="page-links">
             <a href="#">
-              <i class="fa-solid fa-gauge" style="color: rgb(38, 65, 34); font-size: 22px;"></i>
+              <i class="fa-solid fa-gauge"></i>
               Dashboard
             </a>
           </div>
         </div>
-        <div class="menu">
-          <a href="#">
-            <i class="fa-solid fa-ellipsis" style="color: rgb(38, 65, 34); font-size: 22px;"></i>
-          </a>
-        </div>
+        <details class="mobile-navigation">
+          <summary class="menu" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+          </summary>
+          <div class="pages mobile-pages">
+            <div class="page-links">
+              <a href="home-page.html"><i class="fa-solid fa-house"></i>Home</a>
+            </div>
+            <div class="page-links">
+              <a href="report-waste.html"><i class="fa-solid fa-triangle-exclamation"></i>Report Waste</a>
+            </div>
+            <div class="page-links">
+              <a href="recycling.html"><i class="fa-solid fa-recycle"></i>Recycling</a>
+            </div>
+            <div class="page-links">
+              <a href="waste-collection.html"><i class="fa-solid fa-truck"></i>Waste Collection</a>
+            </div>
+            <div class="page-links">
+              <a href="./Environmental.html"><i class="fa-solid fa-lightbulb"></i>Environmental Tips</a>
+            </div>
+            <div class="page-links">
+              <a href="#"><i class="fa-solid fa-gauge"></i>Dashboard</a>
+            </div>
+          </div>
+        </details>
       </header>
-      <main>
+      <main class="dashboard-main">
         <aside class="sidebar" id="navigation">
 
           <div class="sideber-links">
