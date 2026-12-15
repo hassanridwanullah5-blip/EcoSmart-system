@@ -143,7 +143,12 @@ main {
 .main-dashboard {
     flex: 1;
     min-width: 0;
+    max-width: 1280px;
+    margin: 0 auto;
     padding: 25px;
+}
+.dashboard-sidebar-toggle {
+    display: none;
 }
 .hero{
     width: 100%;
@@ -732,5 +737,127 @@ footer {
 
     .recent-activity {
         grid-column: auto;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    main.dashboard-main {
+        position: relative;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 0;
+    }
+
+    .sidebar {
+        display: none;
+        position: absolute;
+        z-index: 20;
+        top: 72px;
+        left: 12px;
+        width: min(280px, calc(100% - 24px));
+        border-radius: 12px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+    }
+
+    .sidebar.is-open {
+        display: block;
+    }
+
+    .main-dashboard {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .dashboard-sidebar-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        margin: 0 auto 18px;
+        padding: 10px 14px;
+        border: 1px solid #dce7df;
+        border-radius: 8px;
+        background: #fff;
+        color: #064b2b;
+        font: inherit;
+        font-size: 13px;
+        cursor: pointer;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .hero-info {
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .hero-details {
+        justify-content: center;
+    }
+
+    .statistics,
+    .analytics,
+    .dashboard-bottom {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .collection-locations,
+    .recent-activity {
+        grid-column: auto;
+    }
+
+    .stat-card {
+        text-align: center;
+    }
+
+    .stat-heading {
+        justify-content: center;
+    }
+
+    .analytics-heading,
+    .bottom-heading {
+        justify-content: center;
+        text-align: center;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px 20px;
+    }
+
+    .contact-info {
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .contact-info a + a {
+        padding-left: 12px;
+    }
+
+    #media-info {
+        align-items: center;
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .main-dashboard {
+        padding: 16px 12px;
+    }
+
+    .donut-placeholder {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .donut-legend {
+        width: 100%;
+        max-width: 240px;
     }
 }

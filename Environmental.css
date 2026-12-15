@@ -293,10 +293,25 @@ footer {
   }
   .hero .info{
     padding: 40px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .info h1,
+  .info > p:nth-of-type(2){
+    text-align: center;
+  }
+  .eco-icons{
+    justify-content: center;
   }
   #hero-image{
     height: 360px;
+    border-top-left-radius: 0;
   }
+    #hero-image img{
+      border-top-left-radius: 0;
+    }
   .tips-section{
     padding: 30px 24px;
   }

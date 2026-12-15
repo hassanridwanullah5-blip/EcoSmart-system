@@ -704,7 +704,6 @@ footer{
         gap: 10px;
         width: 100%;
     }
-    .icons
     .health-icons{
         display: flex;
         flex-direction: column;

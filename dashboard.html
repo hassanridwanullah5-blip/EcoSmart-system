@@ -113,6 +113,10 @@
 
         </aside>
         <section class="main-dashboard" id="main-dashboard">
+          <button class="dashboard-sidebar-toggle" type="button" aria-controls="navigation" aria-expanded="false">
+            <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            Dashboard menu
+          </button>
           <section class="hero">
             <div class="hero-info">
 
@@ -420,5 +424,21 @@
         </div>
       </footer>
     </div>
+    <script>
+      const sidebarToggle = document.querySelector(".dashboard-sidebar-toggle");
+      const sidebar = document.querySelector("#navigation");
+
+      sidebarToggle.addEventListener("click", () => {
+        const isOpen = sidebar.classList.toggle("is-open");
+        sidebarToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      sidebar.addEventListener("click", (event) => {
+        if (event.target.closest("a")) {
+          sidebar.classList.remove("is-open");
+          sidebarToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    </script>
 </body>
 </html>
