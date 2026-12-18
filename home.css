@@ -573,6 +573,9 @@ footer{
         text-align: center;
         width: 100%;
     }
+    .quick-actions h2{
+        text-align: center;
+    }
     #learn-more{
         display: grid;
         grid-template-columns: repeat(1, 1fr);
