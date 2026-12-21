@@ -553,9 +553,14 @@ footer{
     }
 
     .reports-section {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         padding: 15px;
         gap: 20px;
+    }
+
+    .report-types,
+    .report-form {
+        min-width: 0;
     }
 
     .hero-section {
@@ -564,6 +569,7 @@ footer{
 
     .info {
         padding: 20px;
+        text-align: center;
     }
 
     .info h1 {
@@ -681,7 +687,7 @@ footer{
     }
 
     .reports-section {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         padding: 20px;
         gap: 20px;
     }
